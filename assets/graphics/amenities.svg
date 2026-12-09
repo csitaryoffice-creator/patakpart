@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<symbol id="bed" viewBox="0 0 64 64"><path d="M8 49V23m0 15h48v11M8 43h48V31H34v7M12 38v-9h17v9M17 20c4-5 7-5 10 0M37 20c3-5 6-5 10 0"/></symbol>
+<symbol id="people" viewBox="0 0 64 64"><circle cx="23" cy="24" r="7"/><circle cx="42" cy="24" r="7"/><path d="M9 49c1-10 6-15 14-15s13 5 14 15M32 39c3-4 6-5 10-5 8 0 13 5 14 15M27 13c3-5 7-5 10 0"/></symbol>
+<symbol id="house" viewBox="0 0 64 64"><path d="M7 31 32 10l25 21M13 29v23h38V29M26 52V36h12v16M25 19c4-6 10-6 14 0"/></symbol>
+<symbol id="garden" viewBox="0 0 64 64"><path d="M32 53V25M32 38C17 38 12 30 12 23c12 0 20 5 20 15ZM32 44c15 0 20-8 20-15-12 0-20 5-20 15ZM23 17c0-6 5-9 9-12 4 3 9 6 9 12-4-1-6-3-9-6-3 3-5 5-9 6Z"/></symbol>
+<symbol id="spa" viewBox="0 0 64 64"><path d="M9 35h46l-4 14H13L9 35ZM17 49v5m30-5v5M22 30c-6-6 6-7 0-13m10 13c-6-6 6-7 0-13m10 13c-6-6 6-7 0-13"/></symbol>
+<symbol id="baby" viewBox="0 0 64 64"><path d="M11 33c3 14 10 20 21 20s18-6 21-20H11ZM17 33c2-9 8-14 15-14s13 5 15 14M25 26h.1M39 26h.1M28 31c2 2 6 2 8 0M12 53h40M32 19c-6-4-1-9 3-6"/></symbol>
+</svg>

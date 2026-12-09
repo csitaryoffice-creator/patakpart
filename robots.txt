@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# A sitemap URL will be added after the final domain is confirmed.
