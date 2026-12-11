@@ -87,7 +87,12 @@
       const page = doc.querySelector('.booking-page');
       if (!page) throw new Error('missing');
       bookingMount.replaceChildren(...page.childNodes);
+      if (page.hasAttribute('data-static-preview')) {
+        bookingMount.addEventListener('submit', event => event.preventDefault());
+        bookingMount.addEventListener('click', event => { if (event.target.closest('a[href^="/foglalomotor/"]')) event.preventDefault(); });
+      } else {
       const script = document.createElement('script'); script.src = '/foglalomotor/assets/app.js'; script.onerror = () => { bookingMount.insertAdjacentText('afterbegin','A foglalási felület nem indítható. '); }; document.body.append(script);
+      }
     }).catch(() => { bookingMount.textContent = 'A foglalási felület jelenleg nem érhető el. Kérjük, próbálja újra később.'; });
   }
   const booking = document.querySelector('.page-home .booking-placeholder');
