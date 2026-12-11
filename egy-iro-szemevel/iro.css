@@ -1,0 +1,18 @@
+/* Az irodalmi ajánló és az önálló oldal saját stílusai. */
+.iro-recommendation{padding:clamp(2.5rem,4vw,4rem) 0}
+.iro-recommendation .iro-recommendation-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(2rem,4vw,4rem)}
+.iro-recommendation h2{margin-bottom:1.2rem}.iro-recommendation p{max-width:38rem}.iro-recommendation .button{margin-top:.7rem}
+.iro-recommendation img,.page-egy-iro-szemevel .iro-photo img{display:block;width:100%;object-fit:cover;padding:7px;background:#faf8ee;background-clip:padding-box;border:18px solid transparent;border-image:url('../assets/graphics/photo-frame-reference.png') 30 / 18px round;filter:drop-shadow(7px 8px 0 rgba(73,55,39,.14))}
+.iro-recommendation img{height:clamp(300px,32vw,420px)}
+.page-egy-iro-szemevel .page-hero::before{background-image:url('../assets/images/ofalu9-retro-1796669159268.webp')}
+.page-egy-iro-szemevel .iro-article{padding:clamp(3rem,5vw,4.5rem) var(--gutter)}
+.page-egy-iro-szemevel .iro-reading{max-width:780px;margin-inline:auto}
+.page-egy-iro-szemevel .iro-reading h2{margin:2rem 0 1rem;font-size:clamp(2rem,3vw,2.7rem)}
+.page-egy-iro-szemevel .iro-reading p{line-height:1.7;font-size:clamp(1.15rem,1.3vw,1.3rem)}
+.page-egy-iro-szemevel .iro-intro::first-letter{float:left;font-family:'Recoleta Patakpart',serif;font-size:3.7em;line-height:.8;padding:.08em .12em 0 0;color:#344a38}
+.page-egy-iro-szemevel .iro-photo{margin:2.5rem 0}.page-egy-iro-szemevel .iro-photo img{max-height:420px}
+.page-egy-iro-szemevel .iro-book{background:#e7d8bd;padding:clamp(3rem,5vw,4.5rem) 0;text-align:center}
+.page-egy-iro-szemevel .iro-book h2{margin-inline:auto}.page-egy-iro-szemevel .iro-book p{margin:1rem auto 1.5rem}
+@media(max-width:800px){.iro-recommendation .iro-recommendation-grid{grid-template-columns:1fr;gap:1.5rem}.iro-recommendation img{height:300px}}
+.page-elmenyek .iro-recommendation{background:#e7d8bd}
+.page-elmenyek .iro-recommendation + .tr-book{background:transparent}

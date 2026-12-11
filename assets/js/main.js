@@ -29,13 +29,17 @@
     const close = () => {
       header.dataset.menuOpen = 'false';
       toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Menü megnyitása');
     };
     toggle.addEventListener('click', () => {
       const open = header.dataset.menuOpen !== 'true';
       header.dataset.menuOpen = String(open);
       toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Menü bezárása' : 'Menü megnyitása');
       if (open) menu.querySelector('a')?.focus();
     });
+    document.addEventListener('click', event => { if (!header.contains(event.target) && header.dataset.menuOpen === 'true') close(); });
+    window.addEventListener('resize', () => { if (window.innerWidth > 1050 && header.dataset.menuOpen === 'true') close(); });
     menu.addEventListener('click', event => {
       if (event.target.closest('a')) close();
     });
@@ -60,6 +64,13 @@
     function render() { const count=visible(); slides.forEach((slide,i)=>{const pos=(i-index+slides.length)%slides.length; slide.style.order=pos; slide.hidden=pos>=count;}); dots.forEach((dot,i)=>dot.setAttribute('aria-current',i===index?'true':'false')); }
     function change(next, direction=1) { clearTimeout(transitionTimer); next=(next+slides.length)%slides.length; if(next===index) return; if(motion.matches){index=next;render();return;} track.classList.remove('review-track--enter','review-track--exit'); track.style.setProperty('--review-direction',direction); void track.offsetWidth; track.classList.add('review-track--exit'); transitionTimer=setTimeout(()=>{index=next;render();track.classList.remove('review-track--exit');void track.offsetWidth;track.classList.add('review-track--enter');},220); }
     function restart(){clearInterval(timer); if(!motion.matches) timer=setInterval(()=>change(index+1),4800);}
+    [['prev', 'Előző vélemények', '‹', -1], ['next', 'Következő vélemények', '›', 1]].forEach(([side, label, symbol, direction]) => {
+      const button = document.createElement('button');
+      button.type = 'button'; button.className = 'review-arrow review-arrow--' + side;
+      button.setAttribute('aria-label', label); button.textContent = symbol;
+      button.addEventListener('click', () => { change(index + direction, direction); restart(); });
+      if (direction < 0) viewport.before(button); else viewport.after(button);
+    });
     carousel.addEventListener('mouseenter',()=>clearInterval(timer)); carousel.addEventListener('mouseleave',restart);
     carousel.addEventListener('focusin',()=>clearInterval(timer)); carousel.addEventListener('focusout',event=>{if(!carousel.contains(event.relatedTarget)) restart();});
     viewport.addEventListener('pointerdown',event=>{if(event.button!==0)return;startX=event.clientX;startY=event.clientY;viewport.classList.add('is-dragging');clearInterval(timer);});
@@ -67,6 +78,18 @@
     window.addEventListener('pointercancel',()=>{startX=null;viewport.classList.remove('is-dragging');restart();});
     window.addEventListener('resize',render,{passive:true}); render(); restart();
   });
+
+  const bookingMount = document.querySelector('#booking-integrated');
+  if (bookingMount) {
+    const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/foglalomotor/assets/app-scoped.css'; document.head.append(css);
+    fetch('/foglalomotor/' + window.location.search).then(response => { if (!response.ok) throw new Error('unavailable'); return response.text(); }).then(html => {
+      const doc = new DOMParser().parseFromString(html, 'text/html');
+      const page = doc.querySelector('.booking-page');
+      if (!page) throw new Error('missing');
+      bookingMount.replaceChildren(...page.childNodes);
+      const script = document.createElement('script'); script.src = '/foglalomotor/assets/app.js'; script.onerror = () => { bookingMount.insertAdjacentText('afterbegin','A foglalási felület nem indítható. '); }; document.body.append(script);
+    }).catch(() => { bookingMount.textContent = 'A foglalási felület jelenleg nem érhető el. Kérjük, próbálja újra később.'; });
+  }
   const booking = document.querySelector('.page-home .booking-placeholder');
   if (booking) {
     document.documentElement.classList.add('booking-animated');

@@ -1114,3 +1114,161 @@ body:not(.page-home) .page-hero .container::before,body:not(.page-home) .page-he
   border:0 !important;
   box-shadow:1px 1px 0 rgba(68,51,37,.28);
 }
+
+.booking-demo-frame { display:block; width:100%; min-height:2100px; border:0; background:#ede3d0; }
+@media(max-width:700px){.booking-demo-frame{min-height:2900px}}
+
+
+@font-face { font-family: "Recoleta Patakpart"; src: url("../fonts/Recoleta-Patakpart-Extended.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
+h1, h2, h3, h4, h5, h6 { font-family: "Recoleta Patakpart", serif !important; }
+/* Törzsszöveg kontrasztja világos felületeken. */
+main :is(p,li,dd,dt,blockquote){color:#000}
+main :is(.section--forest,.hero,.quote-panel,.home-facts,.newsletter,.photo-card,.house-business) :is(p,li,dd,dt,blockquote){color:#f5f1e8}
+main :is(.google-carousel__slide,.review-card) :is(p,li,dd,dt,blockquote){color:#000}
+/* Aloldalak rövidebb fejléce és hangsúlyosabb lábléclogó */
+body:not(.page-home) .page-hero{min-height:0;height:50svh;max-height:520px;padding:6.5rem var(--gutter) 2rem;display:flex;align-items:center}
+body:not(.page-home) .page-hero .container{width:min(calc(100% - (2 * var(--gutter))),var(--max));margin-inline:auto}
+body:not(.page-home) .page-hero h1{max-width:18ch;font-size:clamp(2.4rem,4.3vw,4.8rem);line-height:1.07}
+.footer-brand .brand-mark{width:170px;height:170px;max-width:none}
+@media(max-width:700px){body:not(.page-home) .page-hero{height:45svh;min-height:280px;padding:6rem var(--gutter) 1.5rem}body:not(.page-home) .page-hero h1{font-size:clamp(2.2rem,8vw,3.2rem)}.footer-brand .brand-mark{width:155px;height:155px}}
+/* Aloldalak címhierarchiája és egységes lábléc. */
+body:not(.page-home) .page-hero h1{font-size:clamp(3.2rem,5.5vw,6rem);max-width:22ch;line-height:1.03}
+.site-footer{border-top:0!important}.site-footer::before{display:none!important}
+@media(max-width:700px){body:not(.page-home) .page-hero h1{font-size:clamp(2.8rem,9vw,4rem)}}
+
+/* Kapcsolat: az elérhetőségek és az űrlap azonos magasságból indulnak. */
+.page-kapcsolat .contact-columns{align-items:start}
+.page-kapcsolat .contact-book{background:#e7d8bd;text-align:center}
+.page-kapcsolat .contact-book .container{max-width:52rem}
+.page-kapcsolat .contact-book .button{margin-top:1rem}
+.page-kapcsolat .contact-book{position:relative;overflow:hidden;isolation:isolate}
+.page-kapcsolat .contact-book::before,.page-kapcsolat .contact-book::after{content:'';position:absolute;top:0;bottom:0;height:100%;width:auto;aspect-ratio:300/520;background:#344a38;mask:url('../graphics/tulipan-allo.svg') center / 100% 100% no-repeat;-webkit-mask:url('../graphics/tulipan-allo.svg') center / 100% 100% no-repeat;pointer-events:none;z-index:-1}
+.page-kapcsolat .contact-book::before{left:0;transform:translateX(-50%)}
+.page-kapcsolat .contact-book::after{right:0;transform:translateX(50%)}
+.page-kapcsolat .contact-book .container{position:relative;width:min(70%,52rem);margin-inline:auto;text-align:center}
+.page-kapcsolat .contact-book h2{margin-inline:auto}
+.page-kapcsolat .contact-book p{margin-inline:auto}
+@media(max-width:600px){.page-kapcsolat .contact-book .container{width:calc(100% - 5.5rem)}}
+/* A foglalási oldal önálló, tömör tartalmi elrendezése. */
+.page-foglalas main>.section{padding-block:clamp(2.5rem,4vw,4rem)}
+.page-foglalas .booking-prices h2,.page-foglalas .booking-terms h2,.page-foglalas .booking-faq h2{max-width:none;margin-bottom:1.4rem}
+.page-foglalas .booking-price-list{margin:1.5rem 0 2rem;border-top:1px solid #bba68c}
+.page-foglalas .booking-price-list>div{display:grid;grid-template-columns:minmax(12rem,1fr) 2fr;gap:1rem;padding:.8rem 0;border-bottom:1px solid #cbbca5}
+.page-foglalas .booking-price-list dt{font-weight:700;color:#344a38}.page-foglalas .booking-price-list dd{margin:0}
+.page-foglalas .booking-szep{padding:1rem 1.4rem;background:#ede3d0;box-shadow:6px 7px 0 rgba(86,65,45,.12)}
+.page-foglalas .booking-szep h3,.page-foglalas .booking-terms-grid h3,.page-foglalas .booking-help h3{font-size:clamp(1.35rem,2vw,1.8rem)}
+.page-foglalas .booking-szep p{margin:.5rem 0}.page-foglalas .booking-terms{background:#e7d8bd}
+.page-foglalas .booking-terms-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin:1.5rem 0}
+.page-foglalas .booking-help{background:#e7d8bd}.page-foglalas .booking-help-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+@media(max-width:700px){.page-foglalas .booking-terms-grid,.page-foglalas .booking-help-grid{grid-template-columns:1fr;gap:1.5rem}.page-foglalas .booking-price-list>div{grid-template-columns:1fr;gap:.2rem}}
+.page-foglalas .booking-facts,.page-foglalas .booking-terms,.page-foglalas .booking-gift{padding-block:clamp(3rem,5vw,4.5rem)}
+.page-foglalas .booking-facts h2,.page-foglalas .booking-terms h2{text-align:center;max-width:none;margin:0 auto 2.5rem}
+.page-foglalas .booking-facts-grid,.page-foglalas .booking-terms-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.4rem 3rem;text-align:center}
+.page-foglalas .booking-facts-grid h3,.page-foglalas .booking-terms-grid h3{font-size:clamp(1.35rem,2vw,1.8rem);margin:.75rem 0}
+.page-foglalas .booking-facts-grid p,.page-foglalas .booking-terms-grid p{margin:0 auto;max-width:31ch}
+.page-foglalas .booking-folk-icon{display:block;width:90px;height:90px;margin:0 auto;background-repeat:no-repeat;mix-blend-mode:multiply}
+.page-foglalas .icon-house{background:url('../graphics/icons/house.png') center/contain no-repeat}.page-foglalas .icon-spa{background:url('../graphics/icons/spa.png') center/contain no-repeat}
+.page-foglalas :is(.icon-child,.icon-minimum,.icon-arrival,.icon-season,.icon-payment,.icon-deposit,.icon-cancel){background-image:url('../graphics/icons/foglalasi-ikonlap.png');background-size:475px 356px}
+.page-foglalas .icon-child{background-position:-9px -36px}.page-foglalas .icon-minimum{background-position:-138px -36px}.page-foglalas .icon-arrival{background-position:-247px -36px}.page-foglalas .icon-season{background-position:-365px -36px}
+.page-foglalas .icon-payment{background-position:-53px -186px}.page-foglalas .icon-deposit{background-position:-185px -186px}.page-foglalas .icon-cancel{background-position:-320px -186px}
+.page-foglalas .booking-terms{background:#e7d8bd}.page-foglalas .booking-szep{margin:2.5rem auto 1rem;text-align:center;background:transparent;box-shadow:none;padding:0}.page-foglalas .booking-szep-list{display:flex;justify-content:center;flex-wrap:wrap;gap:1rem;margin-top:1rem}.page-foglalas .booking-szep-list span{background:#f5f1e8;padding:.8rem 1.4rem;font-weight:700}
+.page-foglalas .booking-demo-section{background:#dce0cf}.page-foglalas .booking-demo-section h2{max-width:none;margin-bottom:1.5rem}
+.page-foglalas .booking-credit{text-align:right;margin:.5rem 0 0;font-size:.95rem;color:#344a38}.page-foglalas .booking-credit a{color:inherit}.page-foglalas .booking-credit a:hover{color:#e0ad00}
+.page-foglalas .booking-gift{background:#e7d8bd}.page-foglalas .booking-gift h2{margin-bottom:1rem}.page-foglalas .booking-gift .button{margin-top:1rem}
+@media(max-width:800px){.page-foglalas .booking-facts-grid,.page-foglalas .booking-terms-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem}}
+@media(max-width:520px){.page-foglalas .booking-facts-grid,.page-foglalas .booking-terms-grid{grid-template-columns:1fr}}
+.page-foglalas .booking-folk-icon{width:104px;height:104px}
+.page-foglalas .icon-child{background-position:-5px -33px}.page-foglalas .icon-minimum{background-position:-134px -33px}.page-foglalas .icon-arrival{background-position:-244px -33px}.page-foglalas .icon-season{background-position:-361px -33px}
+.page-foglalas .icon-payment{background-position:-48px -182px}.page-foglalas .icon-deposit{background-position:-181px -182px}.page-foglalas .icon-cancel{background-position:-316px -182px}
+.page-foglalas .booking-facts h2,.page-foglalas .booking-terms h2{text-align:left;margin-left:0;margin-right:0}
+.page-foglalas .booking-facts-grid article{position:relative;background:#f5f1e8;padding:1.75rem 1.4rem;box-shadow:7px 8px 0 rgba(86,65,45,.12)}
+.page-foglalas .booking-payment-logos{display:flex;justify-content:center;align-items:center;gap:2rem;flex-wrap:wrap;margin-top:2.5rem;color:#344a38;font-weight:700}
+.page-foglalas .booking-demo-section{background:transparent}
+.page-foglalas .booking-shell{background:#344a38;padding:clamp(1rem,2.5vw,2rem)}
+.page-foglalas .booking-credit{color:#f5f1e8;margin:1rem 0 0;text-align:right}.page-foglalas .booking-credit a{color:inherit}.page-foglalas .booking-credit a:hover{color:#e0ad00}
+.page-foglalas :is(.icon-child,.icon-minimum,.icon-arrival,.icon-season,.icon-payment,.icon-deposit,.icon-cancel){background-image:url('../graphics/icons/foglalasi-atlatszo.png');background-size:430px auto;mix-blend-mode:normal}
+.page-foglalas .icon-child{background-position:-9px -34px}.page-foglalas .icon-minimum{background-position:-116px -34px}.page-foglalas .icon-arrival{background-position:-215px -34px}.page-foglalas .icon-season{background-position:-320px -34px}
+.page-foglalas .icon-payment{background-position:-44px -169px}.page-foglalas .icon-deposit{background-position:-161px -169px}.page-foglalas .icon-cancel{background-position:-283px -169px}
+.page-foglalas .booking-payment-logos{display:block;text-align:center}.page-foglalas .booking-payment-logos img{display:block;width:min(100%,720px);height:auto;margin:0 auto}.page-foglalas .booking-payment-logos p{font-size:.95rem;margin:.5rem auto 0}
+.page-foglalas :is(.icon-child,.icon-minimum,.icon-arrival,.icon-season,.icon-payment,.icon-deposit,.icon-cancel){height:84px}
+.page-foglalas .icon-child{background-position:-9px -37px}.page-foglalas .icon-minimum{background-position:-116px -37px}.page-foglalas .icon-arrival{background-position:-215px -37px}.page-foglalas .icon-season{background-position:-320px -37px}
+.page-foglalas .icon-payment{background-position:-44px -174px}.page-foglalas .icon-deposit{background-position:-161px -174px}.page-foglalas .icon-cancel{background-position:-283px -174px}
+/* Foglalási oldal finomhangolás. */
+.page-foglalas .page-hero::before{background-image:url('../images/patakpart-konyha2.jpg');background-position:center 42%}
+.page-foglalas .booking-facts-grid article{background:rgba(245,241,232,.72);display:flex;flex-direction:column;align-items:center}
+.page-foglalas .booking-facts-grid article::before,.page-foglalas .booking-facts-grid article::after{content:'';position:absolute;width:24px;height:24px;background:#87947b;opacity:.5;mask:url('../graphics/grafikai-elem.webp') center/contain no-repeat;-webkit-mask:url('../graphics/grafikai-elem.webp') center/contain no-repeat}
+.page-foglalas .booking-facts-grid article::before{top:.45rem;left:.45rem;transform:rotate(-45deg)}
+.page-foglalas .booking-facts-grid article::after{bottom:.45rem;right:.45rem;transform:rotate(135deg)}
+.page-foglalas .booking-facts-grid .booking-folk-icon{flex:0 0 84px;height:84px;transform:scale(.8);transform-origin:center}
+.page-foglalas .booking-facts-grid h3{margin:.75rem 0;min-height:2.4em;display:flex;align-items:center;justify-content:center}
+.page-foglalas .booking-terms-grid .icon-deposit{width:120px;height:95px;background-position:-158px -174px}
+.page-foglalas .booking-shell{box-shadow:8px 10px 0 rgba(86,65,45,.15);padding-bottom:clamp(1rem,2.5vw,2rem)}
+.page-foglalas .booking-credit{margin:clamp(1rem,2.5vw,2rem) 0 0;padding:0;text-align:right}
+.page-foglalas .booking-payment-logos img{width:min(100%,520px)}
+@media(max-width:520px){.page-foglalas .booking-facts-grid h3{min-height:0}}
+.page-foglalas .payment-graphics{display:flex;align-items:center;justify-content:center;gap:2rem;flex-wrap:wrap}
+.page-foglalas .payment-graphics span{display:block;height:140px;background-image:url('../graphics/icons/fizetesi-modok.png');background-repeat:no-repeat;background-size:500px auto}
+.page-foglalas .payment-stripe{width:140px;background-position:left center}
+.page-foglalas .payment-cards{width:350px;background-position:right center;max-width:100%}
+.page-foglalas .booking-facts-grid .booking-corner{position:absolute;width:24px;height:24px;background:#87947b;opacity:.5;mask:url('../graphics/grafikai-elem.webp') center/contain no-repeat;-webkit-mask:url('../graphics/grafikai-elem.webp') center/contain no-repeat;pointer-events:none}
+.page-foglalas .booking-corner-tr{top:.45rem;right:.45rem;transform:rotate(45deg)}
+.page-foglalas .booking-corner-bl{bottom:.45rem;left:.45rem;transform:rotate(-135deg)}
+.page-foglalas .booking-terms-grid article{display:flex;flex-direction:column;align-items:center}
+.page-foglalas .booking-terms-grid .booking-folk-icon{flex:0 0 84px;height:84px}
+.page-foglalas .booking-terms-grid .icon-deposit{width:120px;height:84px;background-position:-158px -174px}
+.page-foglalas .booking-terms-grid h3{min-height:2.4em;display:flex;align-items:center;justify-content:center}
+.page-foglalas .booking-demo-section h2{margin-bottom:2.5rem}
+.page-foglalas .booking-shell>.booking-credit{display:block;width:100%;max-width:none;margin:clamp(1rem,2.5vw,2rem) 0 0;text-align:right!important}
+@media(max-width:520px){.page-foglalas .booking-terms-grid h3{min-height:0}}
+
+/* Kezdőlap: hero és a vélemények oldalsó lapozói. */
+.page-home .hero-shade { background: linear-gradient(90deg, rgba(16,25,18,.91) 0%, rgba(16,25,18,.82) 32%, rgba(16,25,18,.68) 52%, rgba(16,25,18,.22) 80%, rgba(16,25,18,.05) 100%); }
+.page-home .google-carousel { display:grid; grid-template-columns:44px minmax(0,1fr) 44px; align-items:center; gap:1rem; }
+.page-home .google-carousel > p { grid-column:1 / -1; grid-row:1; }
+.page-home .google-carousel .review-viewport { grid-column:2; grid-row:2; width:100%; min-width:0; }
+.page-home .review-arrow { border:0; background:transparent; color:#f5f1e8; font-size:3rem; line-height:1; cursor:pointer; padding:0; }
+.page-home .review-arrow--prev { grid-column:1; grid-row:2; }
+.page-home .review-arrow--next { grid-column:3; grid-row:2; }
+.page-home .google-carousel__controls { grid-column:1 / -1; grid-row:3; }
+.page-home #hirlevel fieldset:disabled { opacity:1; }
+.page-home #hirlevel .newsletter-fields .button { background:#f5f1e8; color:#344a38; box-shadow:0 4px 10px rgba(0,0,0,.2); }
+.page-hazirend .page-hero::before { display:block; background-image:url('../images/hero-haz.webp'); background-position:center 55%; }
+.page-kapcsolat .page-hero::before { background-image:url('../images/kapcsolat-postalada.png'); background-position:center 50%; }
+@media (max-width:700px) { .page-home .google-carousel { grid-template-columns:28px minmax(0,1fr) 28px; gap:.4rem; } .page-home .review-arrow { font-size:2.5rem; } }
+
+/* Hírlevélmezők és térképes felhívás a kezdőlapon. */
+.page-home #hirlevel .newsletter-fields input,
+.page-home #hirlevel .newsletter-fields input:disabled { background:#f5f1e8; color:#344a38; opacity:1; -webkit-text-fill-color:#344a38; }
+.page-home #hirlevel .newsletter-fields .button,
+.page-home #hirlevel .newsletter-fields .button:disabled { background:#ddcbaa; color:#344a38; opacity:1; -webkit-text-fill-color:#344a38; box-shadow:7px 8px 0 rgba(20,31,23,.22); }
+.page-home #hirlevel .newsletter-fields .button:hover,
+.page-home #hirlevel .newsletter-fields .button:disabled:hover { background:#f5f1e8; color:#344a38; box-shadow:1px 1px 0 rgba(68,51,37,.28); }
+.page-home .home-map-button { margin-top:2.75rem; }
+
+@media (max-width:700px) { .page-home .hero-shade { background:linear-gradient(90deg, rgba(16,25,18,.88) 0%, rgba(16,25,18,.76) 55%, rgba(16,25,18,.43) 100%); } }
+
+/* A hírlevélgomb árnyéka a konténer szélén is látható marad. */
+.page-home #hirlevel .newsletter { overflow:visible; }
+.page-home #hirlevel .newsletter-fields .button { appearance:none; -webkit-appearance:none; }
+
+/* Érintőképernyős navigáció és kényelmes, olvasható tördelés. */
+@media (max-width:1050px) {
+  .menu-toggle { align-items:center; gap:.65rem; min-height:48px; padding:.55rem .8rem; cursor:pointer; }
+  .menu-toggle__icon { display:grid; gap:5px; width:24px; }
+  .menu-toggle__icon span { display:block; height:2px; width:100%; background:currentColor; transition:transform .2s,opacity .2s; }
+  .site-header[data-menu-open="true"] .menu-toggle__icon span:first-child { transform:translateY(7px) rotate(45deg); }
+  .site-header[data-menu-open="true"] .menu-toggle__icon span:nth-child(2) { opacity:0; }
+  .site-header[data-menu-open="true"] .menu-toggle__icon span:last-child { transform:translateY(-7px) rotate(-45deg); }
+  .site-header[data-menu-open="true"] .nav-list { max-height:calc(100dvh - 5rem); overflow-y:auto; overscroll-behavior:contain; }
+  .site-header[data-menu-open="true"] .nav-list a { min-height:48px; display:flex; align-items:center; }
+}
+@media (max-width:700px) {
+  .page-home .hero-content { padding-inline:0; }
+  .page-home .google-carousel__controls { flex-wrap:wrap; }
+  .page-home .review-track .google-carousel__slide { min-height:0; }
+  .page-home .home-facts .facts { gap:1rem; }
+  .page-home #hirlevel .newsletter-fields .button { width:100%; }
+  .page-home main > .section:last-child iframe { height:300px!important; }
+  .footer-simple nav { gap:.8rem 1.2rem; }
+  .footer-social a { min-width:44px; min-height:44px; display:inline-flex; align-items:center; justify-content:center; }
+}

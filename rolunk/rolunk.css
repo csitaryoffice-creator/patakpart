@@ -1,0 +1,44 @@
+.page-rolunk .about-section{padding:clamp(3rem,5vw,4.75rem) 0}
+.page-rolunk .about-section h2{margin:0 0 1.3rem}
+.page-rolunk .about-section p{line-height:1.55}
+.about-intro,.about-album{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.about-intro p:last-child,.about-village-copy p:last-child{margin-bottom:0}
+.about-single,.about-village-photos img{display:block;width:100%;border:18px solid transparent;border-image:url('../assets/graphics/photo-frame-reference.png') 30 / 18px round;filter:drop-shadow(7px 8px 0 rgba(73,55,39,.14));background:#faf8ee;background-clip:padding-box;object-fit:cover}
+.about-single{padding:7px}.about-intro .about-single{height:clamp(320px,36vw,460px);object-position:center 53%}
+.about-village-copy{max-width:70rem}.about-village-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.15rem;margin-top:2rem}.about-village-photos img{height:290px}
+.about-history-intro{max-width:67rem;margin-bottom:2rem}.about-album{align-items:center}.about-album figure{margin:0}.about-album figure img{height:clamp(300px,32vw,440px)}.about-album figcaption{font-size:.95rem;margin:.9rem 0 0 .25rem;font-style:italic}
+.about-timeline{list-style:none;padding:0 0 0 1.5rem;margin:0;border-left:1px solid #87947b}.about-timeline li{position:relative;padding:0 0 1.45rem 1rem}.about-timeline li:last-child{padding-bottom:0}.about-timeline li:before{content:'';position:absolute;left:-1.85rem;top:.65rem;width:.65rem;height:.65rem;background:#87947b;transform:rotate(45deg)}.about-timeline h3{margin:0 0 .3rem;font-size:clamp(1.35rem,2vw,1.8rem)}.about-timeline p{margin:0}
+.page-rolunk .about-welcome{background-color:#344a38;background-image:url('../assets/images/zold-vakolat.jpeg');background-blend-mode:multiply;color:#f5f1e8}.about-welcome-inner{max-width:54rem;margin:auto}.page-rolunk .about-welcome h2,.page-rolunk .about-welcome p,.page-rolunk .about-welcome blockquote{color:#f5f1e8}.about-welcome blockquote{font-family:Beyline,serif;font-size:clamp(1.8rem,3vw,2.7rem);line-height:1.24;margin:2rem 0}.about-signature{margin-top:2rem}.about-signature strong{font-family:Beyline,serif;font-size:1.6rem;font-weight:400}.about-book{text-align:center}.about-book p{margin:0 auto 1.5rem;max-width:45rem}
+@media(max-width:800px){.about-intro,.about-album{grid-template-columns:1fr;gap:2rem}.about-intro .about-single,.about-album figure img{height:350px}.about-village-photos{gap:.7rem}.about-village-photos img{height:210px;border-width:13px;border-image-width:13px}}
+@media(max-width:520px){.page-rolunk .about-section{padding:2.75rem 0}.about-intro .about-single{height:300px}.about-village-photos{grid-template-columns:repeat(2,minmax(0,1fr))}.about-village-photos img{height:190px}.about-village-photos img:first-child{grid-column:span 2;height:220px}.about-album figure img{height:280px}.about-welcome blockquote{margin:1.5rem 0}.about-timeline h3{font-size:1.35rem}}
+.page-rolunk .about-village{background:#e7d8bd}
+.about-timeline li:before{width:24px;height:30px;left:-2.3rem;top:.35rem;transform:none;background:#87947b;mask:url('../assets/graphics/grafikai-elem.webp') center/contain no-repeat;-webkit-mask:url('../assets/graphics/grafikai-elem.webp') center/contain no-repeat}
+.about-timeline-button{display:block;width:100%;text-align:left;background:none;border:0;padding:0;color:#344a38;font:inherit;cursor:pointer}.about-timeline-button span{display:block}.about-timeline-title{font-family:Beyline,serif;font-size:clamp(1.35rem,2vw,1.8rem);line-height:1.15;margin:0 0 .3rem}.about-timeline-button[aria-pressed=true] .about-timeline-title{text-decoration:underline;text-underline-offset:.2em}.about-timeline-button:focus-visible{outline:2px solid #344a38;outline-offset:5px}.about-history-figure{position:relative}.about-history-disclaimer{position:absolute;top:24px;right:24px;background:#f5f1e8;color:#344a38;padding:.2rem .55rem;font-size:.8rem}
+.page-rolunk .about-welcome{position:relative;background:#344a38;background-image:none;padding-block:7rem;color:#f5f1e8}.about-welcome:before,.about-welcome:after{content:'';position:absolute;left:0;right:0;height:72px;background:#ede3d0;mask:url('../assets/graphics/grafikai-elem.webp') center top/72px 72px repeat-x;-webkit-mask:url('../assets/graphics/grafikai-elem.webp') center top/72px 72px repeat-x}.about-welcome:before{top:0}.about-welcome:after{bottom:0;mask-position:center bottom;-webkit-mask-position:center bottom}
+.page-rolunk .about-book{position:relative;text-align:center;overflow:hidden;isolation:isolate;background:transparent;padding-block:4.5rem}.about-book .container{position:relative;z-index:1;width:min(70%,850px)}.about-book h2{max-width:23ch;margin-inline:auto!important}.about-book p{margin:1rem auto 1.5rem}
+@media(max-width:600px){.page-rolunk .about-welcome{padding-block:5rem}.about-welcome:before,.about-welcome:after{height:48px;mask-size:48px 48px;-webkit-mask-size:48px 48px}.page-rolunk .about-book{padding-block:3rem}.about-book .container{width:calc(100% - 5.5rem)}}
+@media(max-width:600px){.about-book .container{width:calc(100% - 9.5rem)}}
+/* A bemutatkozás az oldal meglévő címsor- és törzsszöveg-betűit használja. */
+.about-welcome blockquote,.about-timeline-title{font-family:"Recoleta Patakpart",serif}
+.about-signature strong{font-family:var(--body);font-weight:700}
+.about-welcome::before,.about-welcome::after{display:none}
+.page-rolunk .about-welcome{padding-block:clamp(3rem,5vw,4.75rem)}
+/* A személyes üzenet a mintához hasonlóan középre rendezett, díszítővonal nélkül. */
+.about-welcome-inner{text-align:center;max-width:62rem;margin-inline:auto}
+.page-rolunk .about-welcome h2{max-width:25ch;margin-inline:auto;line-height:1.12}
+.page-rolunk .about-welcome blockquote{max-width:30ch;margin:2.25rem auto;font-family:"Recoleta Patakpart",serif;font-style:italic;line-height:1.2}
+.page-rolunk .about-welcome-inner>p:not(.about-signature):not(.about-farewell){max-width:54rem;margin:0 auto 1.15rem;line-height:1.5}
+.page-rolunk .about-welcome .about-farewell{font-family:"Recoleta Patakpart",serif;font-style:italic;font-size:clamp(1.45rem,2.4vw,2.2rem);line-height:1.25;margin:2rem auto 1.6rem}
+.page-rolunk .about-signature{margin:0 auto;line-height:1.35}
+.about-signature strong{font-family:"Recoleta Patakpart",serif;font-weight:400;font-size:clamp(1.6rem,2.6vw,2.3rem)}
+@media(max-width:600px){.page-rolunk .about-welcome blockquote{margin:1.7rem auto}.page-rolunk .about-welcome .about-farewell{margin:1.6rem auto 1.3rem}}
+
+/* Az idővonal állomásai választhatók; a személyes üzenetet népi szegély keretezi. */
+.page-rolunk .about-timeline-hint{margin:0 0 1.4rem;font-style:italic;color:#526650}
+.about-timeline-button .about-timeline-title{text-decoration:underline;text-decoration-color:#87947b;text-decoration-thickness:1px;text-underline-offset:.2em}
+.about-timeline-button:hover .about-timeline-title,.about-timeline-button:focus-visible .about-timeline-title{color:#87947b;text-decoration-thickness:2px}
+.about-timeline-button[aria-pressed=true] .about-timeline-title{font-weight:700;text-decoration-color:#344a38;text-decoration-thickness:2px}
+.about-welcome::before,.about-welcome::after{display:block;height:72px;mask-size:72px 72px;-webkit-mask-size:72px 72px}
+.page-rolunk .about-welcome{padding-block:clamp(4.5rem,6vw,6rem)}
+
+@media(max-width:600px){.about-book .container{width:calc(100% - 3rem)}.about-intro,.about-album{gap:1.5rem}.about-timeline-button{min-height:44px}}
