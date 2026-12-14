@@ -1,0 +1,120 @@
+<!doctype html><html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Patakpart Vendégház Admin - preview</title><link rel="icon" href="/foglalomotor/assets/images/csitary-office-favicon-32.png" sizes="32x32" type="image/png"><link rel="icon" href="/foglalomotor/assets/images/csitary-office-favicon-192.png" sizes="192x192" type="image/png"><link rel="apple-touch-icon" href="/foglalomotor/assets/images/csitary-office-apple-touch-icon.png" sizes="180x180"><meta name="description" content="Patakpart Vendégház bemutató foglalási rendszer szállásválasztóval, naptárral és azonnali árösszegzéssel."><link rel="canonical" href="http://127.0.0.1:8090/"><meta property="og:type" content="website"><meta property="og:title" content="Foglalás: Patakpart Vendégház"><meta property="og:description" content="Válassz szállást, jelöld ki az időpontot, és próbáld ki a foglalási folyamatot."><meta property="og:url" content="http://127.0.0.1:8090/"><meta property="og:image" content="http://127.0.0.1:8090/assets/images/demo/patakpart.webp"><meta property="og:image:alt" content="Patakpart Vendégház Ófaluban"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Foglalás: Patakpart Vendégház"><meta name="twitter:description" content="Bemutató online szállásfoglalás."><meta name="twitter:image" content="http://127.0.0.1:8090/assets/images/demo/patakpart.webp"><link rel="stylesheet" href="/foglalomotor/assets/app.css?v=forest-hungary-25"><meta name="robots" content="noindex, nofollow"><script>document.addEventListener("submit",function(e){e.preventDefault()})</script></head><body>
+        <div class="admin-layout">
+            <aside class="admin-sidebar" data-admin-sidebar>
+                <div class="admin-sidebar-head"><h1>Patakpart Admin</h1><button class="admin-menu-toggle" type="button" aria-expanded="false" aria-controls="admin-navigation" data-admin-menu-toggle><span></span><span></span><span></span><b>Menü</b></button></div>
+                <div class="admin-sidebar-menu" id="admin-navigation" data-admin-menu>
+                <nav>
+                    <a class="active" href="/admin/">Áttekintés</a>
+                    <a class="" href="/admin/pages/calendar.html">Naptár</a>
+                    <a class="" href="/admin/pages/bookings.html">Foglalások</a>
+                    <a class="" href="/admin/pages/archive.html">Archívum</a>
+                    <a class="" href="/admin/pages/accommodations.html">Szálláshelyek</a>
+                    <a class="" href="/admin/pages/prices.html">Szállásárak</a>
+                    <a class="" href="/admin/pages/extras.html">Extrák</a>
+                    <a class="" href="/admin/pages/periods.html">Árazási időszakok</a>
+                    <a class="" href="/admin/pages/blocked.html">Lezárt időpontok</a>
+                    <a class="" href="/admin/pages/coupons.html">Kuponok</a>
+                    <a class="" href="/admin/pages/settings.html">Beállítások</a>
+                    <a href="/foglalas/">Publikus oldal</a>
+                </nav>
+                </div>
+            </aside>
+            <main class="admin-content">
+                <div class="admin-topbar">
+                    <div><p class="eyebrow">Funkcionális preview</p><h1>Áttekintés</h1></div>
+                    <div class="admin-topbar-actions"><a class="button secondary admin-public-switch" href="/foglalas/">Foglalási oldal</a><span>Bemutató rendszer · demo</span></div>
+                </div>
+                
+                
+                
+        <section class="admin-card">
+            <div class="admin-topbar"><h2>Naptár</h2><div class="inline-actions"><a class="button primary" href="/admin/?page=bookings&action=new">Új foglalás hozzáadása</a><a class="button secondary" href="/admin/pages/calendar.html">Naptár menü</a></div></div>
+            
+        <div class="admin-calendar-shell">
+            <form class="admin-calendar-toolbar" method="get" action="/admin/">
+                <input type="hidden" name="page" value="dashboard">
+                <div class="segmented two-options">
+                    <a class="" href="/admin/?page=dashboard&calendar_view=week&calendar_date=2026-12-14">Heti</a>
+                    <a class="active" href="/admin/?page=dashboard&calendar_view=month&calendar_date=2026-12-14">Havi</a>
+                </div>
+                <input type="hidden" name="calendar_view" value="month">
+                <div class="admin-calendar-date-row"><label><span>Dátum</span><input type="date" name="calendar_date" value="2026-12-14"></label><button class="primary" type="submit">Ugrás</button></div>
+                <div class="calendar-toolbar-actions">
+                    <a class="button secondary" href="/admin/?page=dashboard&calendar_view=month&calendar_date=2026-11-14">Előző</a>
+                    <a class="button secondary" href="/admin/?page=dashboard&calendar_view=month&calendar_date=2026-12-14">Ma</a>
+                    <a class="button secondary" href="/admin/?page=dashboard&calendar_view=month&calendar_date=2027-01-14">Következő</a>
+                </div>
+            </form>
+            <div class="admin-calendar-legend"><div><strong>Állapot</strong><span><i style="background:#d4aa4a"></i>Függő</span><span><i style="background:#6f9a7b"></i>Visszaigazolt</span><span><i style="background:#397c9e"></i>Fizetett</span><span><i style="background:#a68e80"></i>Visszautasított</span><span><i style="background:#8d7a70"></i>Lemondott</span><span><i style="background:#718078"></i>Lezárt</span></div><div><strong>Szállás</strong><span><i style="background:#2f6f55"></i>Patakpart Vendégház</span></div></div>
+            <div class="admin-calendar-title"><strong>2026. december</strong><span>0 esemény</span></div>
+            <div class="admin-calendar-month compact"><h3>2026. december</h3><div class="admin-calendar-scroll"><div class="admin-calendar-grid"><div class="admin-calendar-weekday">H</div><div class="admin-calendar-weekday">K</div><div class="admin-calendar-weekday">Sze</div><div class="admin-calendar-weekday">Cs</div><div class="admin-calendar-weekday">P</div><div class="admin-calendar-weekday">Szo</div><div class="admin-calendar-weekday">V</div><div class="admin-calendar-empty"></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>1</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>2</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>3</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>4</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>5</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>6</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>7</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>8</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>9</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>10</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>11</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>12</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>13</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day today"><div class="admin-calendar-day-head"><strong>14</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>15</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>16</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>17</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>18</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>19</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>20</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>21</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>22</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>23</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>24</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>25</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>26</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>27</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>28</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>29</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>30</strong></div><div class="admin-calendar-events"></div></div><div class="admin-calendar-day "><div class="admin-calendar-day-head"><strong>31</strong></div><div class="admin-calendar-events"></div></div></div></div></div>
+        </div>
+    
+        </section>
+        <section class="stats" role="tablist" aria-label="Foglalások gyorsszűrője">
+            <button class="stat" type="button" role="tab" aria-selected="false" data-dashboard-tab="all"><span>Összes foglalás</span><strong>0</strong><small>Lista megjelenítése</small></button>
+            <button class="stat" type="button" role="tab" aria-selected="false" data-dashboard-tab="active"><span>Aktív foglalás</span><strong>0</strong><small>Lista megjelenítése</small></button>
+            <button class="stat" type="button" role="tab" aria-selected="false" data-dashboard-tab="pending"><span>Függőben</span><strong>0</strong><small>Lista megjelenítése</small></button>
+        </section>
+        <section class="admin-card" id="dashboard-bookings">
+            
+        <div data-dashboard-panel="all" hidden>
+            <h2>Összes foglalás</h2>
+            <div class="alert alert-info">Ebben a kategóriában jelenleg nincs foglalás.</div>
+            <div class="table-wrap"><table class="booking-table"><thead><tr><th>Azonosító</th><th>Vendég</th><th>Szállás</th><th>Időszak</th><th>Státusz</th><th>Fizetés</th><th>Összeg</th></tr></thead><tbody><tr><td colspan="7">Nincs megjeleníthető foglalás.</td></tr></tbody></table></div>
+        </div>
+    
+        <div data-dashboard-panel="active" hidden>
+            <h2>Aktív foglalások</h2>
+            <div class="alert alert-info">Ebben a kategóriában jelenleg nincs foglalás.</div>
+            <div class="table-wrap"><table class="booking-table"><thead><tr><th>Azonosító</th><th>Vendég</th><th>Szállás</th><th>Időszak</th><th>Státusz</th><th>Fizetés</th><th>Összeg</th></tr></thead><tbody><tr><td colspan="7">Nincs megjeleníthető foglalás.</td></tr></tbody></table></div>
+        </div>
+    
+        <div data-dashboard-panel="pending" hidden>
+            <h2>Függőben lévő foglalások</h2>
+            <div class="alert alert-info">Ebben a kategóriában jelenleg nincs foglalás.</div>
+            <div class="table-wrap"><table class="booking-table"><thead><tr><th>Azonosító</th><th>Vendég</th><th>Szállás</th><th>Időszak</th><th>Státusz</th><th>Fizetés</th><th>Összeg</th></tr></thead><tbody><tr><td colspan="7">Nincs megjeleníthető foglalás.</td></tr></tbody></table></div>
+        </div>
+    
+        <div data-dashboard-panel="upcoming" >
+            <h2>Közelgő foglalások</h2>
+            <div class="alert alert-info">Ebben a kategóriában jelenleg nincs foglalás.</div>
+            <div class="table-wrap"><table class="booking-table"><thead><tr><th>Azonosító</th><th>Vendég</th><th>Szállás</th><th>Időszak</th><th>Státusz</th><th>Fizetés</th><th>Összeg</th></tr></thead><tbody><tr><td colspan="7">Nincs megjeleníthető foglalás.</td></tr></tbody></table></div>
+        </div>
+    
+        </section>
+        
+        <section class="admin-card" id="coupons">
+            <h2>Kupon létrehozása</h2>
+            <form method="post" action="/admin/coupon">
+                <div class="grid four">
+                    <label><span>Kód</span><input name="code" required placeholder="PL. TAVASZ15"></label>
+                    <label><span>Kedvezmény</span><div class="unit-input"><input type="number" name="discount_value" value="5" step="5" min="5" max="100" required ><span>%</span></div></label>
+                    <label><span>Felhasználási limit</span><div class="unit-input"><input type="number" name="usage_limit" value="" step="1" min="1"   data-coupon-limit-input><span>×</span></div></label>
+                    <label><span>Érvényesség kezdete</span><input type="date" name="valid_from"></label>
+                    <label><span>Érvényesség vége</span><input type="date" name="valid_to"></label>
+                </div>
+                <label class="check"><input type="checkbox" name="unlimited" value="1"  data-coupon-unlimited><span>Korlátlan felhasználás</span></label>
+                <button class="primary" type="submit">Kupon mentése</button>
+            </form>
+            <div class="table-wrap"><table><thead><tr><th>Kód</th><th>Kedvezmény</th><th>Érvényesség</th><th>Limit</th><th>Használat</th></tr></thead><tbody></tbody></table></div>
+        </section>
+        <section class="admin-card" id="blocked">
+            <h2>Lezárt időszak létrehozása</h2>
+            <form method="post" action="/admin/block">
+                <div class="grid three">
+                    <label><span>Kezdete</span><input type="date" name="starts_on" required></label>
+                    <label><span>Vége</span><input type="date" name="ends_on" required></label>
+                    <label><span>Megjegyzés</span><input name="note"></label>
+                </div>
+                <fieldset class="fieldset"><legend>Érintett szállások</legend><label class="check"><input type="checkbox" name="accommodation_ids" value="1"><span>Patakpart Vendégház</span></label></fieldset>
+                <button class="primary" type="submit">Lezárás mentése</button>
+            </form>
+            <div class="table-wrap"><table><thead><tr><th>Időszak</th><th>Szállások</th><th>Megjegyzés</th></tr></thead><tbody></tbody></table></div>
+        </section>
+    
+    
+            </main>
+        </div>
+        <script src="/foglalomotor/assets/app.js?v=forest-hungary-25"></script>
+    </body></html>

@@ -1,0 +1,33 @@
+<!doctype html><html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Patakpart Vendégház Admin - preview</title><link rel="icon" href="/foglalomotor/assets/images/csitary-office-favicon-32.png" sizes="32x32" type="image/png"><link rel="icon" href="/foglalomotor/assets/images/csitary-office-favicon-192.png" sizes="192x192" type="image/png"><link rel="apple-touch-icon" href="/foglalomotor/assets/images/csitary-office-apple-touch-icon.png" sizes="180x180"><meta name="description" content="Patakpart Vendégház bemutató foglalási rendszer szállásválasztóval, naptárral és azonnali árösszegzéssel."><link rel="canonical" href="http://127.0.0.1:8090/"><meta property="og:type" content="website"><meta property="og:title" content="Foglalás: Patakpart Vendégház"><meta property="og:description" content="Válassz szállást, jelöld ki az időpontot, és próbáld ki a foglalási folyamatot."><meta property="og:url" content="http://127.0.0.1:8090/"><meta property="og:image" content="http://127.0.0.1:8090/assets/images/demo/patakpart.webp"><meta property="og:image:alt" content="Patakpart Vendégház Ófaluban"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Foglalás: Patakpart Vendégház"><meta name="twitter:description" content="Bemutató online szállásfoglalás."><meta name="twitter:image" content="http://127.0.0.1:8090/assets/images/demo/patakpart.webp"><link rel="stylesheet" href="/foglalomotor/assets/app.css?v=forest-hungary-25"><meta name="robots" content="noindex, nofollow"><script>document.addEventListener("submit",function(e){e.preventDefault()})</script></head><body>
+        <div class="admin-layout">
+            <aside class="admin-sidebar" data-admin-sidebar>
+                <div class="admin-sidebar-head"><h1>Patakpart Admin</h1><button class="admin-menu-toggle" type="button" aria-expanded="false" aria-controls="admin-navigation" data-admin-menu-toggle><span></span><span></span><span></span><b>Menü</b></button></div>
+                <div class="admin-sidebar-menu" id="admin-navigation" data-admin-menu>
+                <nav>
+                    <a class="" href="/admin/">Áttekintés</a>
+                    <a class="" href="/admin/pages/calendar.html">Naptár</a>
+                    <a class="" href="/admin/pages/bookings.html">Foglalások</a>
+                    <a class="" href="/admin/pages/archive.html">Archívum</a>
+                    <a class="active" href="/admin/pages/accommodations.html">Szálláshelyek</a>
+                    <a class="" href="/admin/pages/prices.html">Szállásárak</a>
+                    <a class="" href="/admin/pages/extras.html">Extrák</a>
+                    <a class="" href="/admin/pages/periods.html">Árazási időszakok</a>
+                    <a class="" href="/admin/pages/blocked.html">Lezárt időpontok</a>
+                    <a class="" href="/admin/pages/coupons.html">Kuponok</a>
+                    <a class="" href="/admin/pages/settings.html">Beállítások</a>
+                    <a href="/foglalas/">Publikus oldal</a>
+                </nav>
+                </div>
+            </aside>
+            <main class="admin-content">
+                <div class="admin-topbar">
+                    <div><p class="eyebrow">Funkcionális preview</p><h1>Szálláshelyek</h1></div>
+                    <div class="admin-topbar-actions"><a class="button secondary admin-public-switch" href="/foglalas/">Foglalási oldal</a><span>Bemutató rendszer · demo</span></div>
+                </div>
+                
+                
+                <section class="admin-card"><div class="admin-topbar"><h2>Szálláshelyek</h2><a class="button primary" href="/admin/?page=accommodations&action=new">Új szálláshely</a></div><div class="table-wrap management-table-wrap"><table class="management-table"><thead><tr><th>Sorrend</th><th>Név</th><th>Létszám</th><th>Wellness</th><th>Publikus</th><th></th></tr></thead><tbody><tr><td>1.</td><td>Patakpart Vendégház</td><td>2–7 fő</td><td></td><td>Igen</td><td><div class="inline-actions"><a class="button secondary" href="/admin/?page=accommodations&action=edit&id=1">Szerkesztés</a><form method="post" action="/admin/manage" onsubmit="return confirm('Biztosan törlöd?')"><input type="hidden" name="action" value="accommodation_delete"><input type="hidden" name="id" value="1"><button class="secondary" type="submit">Törlés</button></form></div></td></tr></tbody></table></div></section>
+            </main>
+        </div>
+        <script src="/foglalomotor/assets/app.js?v=forest-hungary-25"></script>
+    </body></html>

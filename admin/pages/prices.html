@@ -1,0 +1,33 @@
+<!doctype html><html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Patakpart Vendégház Admin - preview</title><link rel="icon" href="/foglalomotor/assets/images/csitary-office-favicon-32.png" sizes="32x32" type="image/png"><link rel="icon" href="/foglalomotor/assets/images/csitary-office-favicon-192.png" sizes="192x192" type="image/png"><link rel="apple-touch-icon" href="/foglalomotor/assets/images/csitary-office-apple-touch-icon.png" sizes="180x180"><meta name="description" content="Patakpart Vendégház bemutató foglalási rendszer szállásválasztóval, naptárral és azonnali árösszegzéssel."><link rel="canonical" href="http://127.0.0.1:8090/"><meta property="og:type" content="website"><meta property="og:title" content="Foglalás: Patakpart Vendégház"><meta property="og:description" content="Válassz szállást, jelöld ki az időpontot, és próbáld ki a foglalási folyamatot."><meta property="og:url" content="http://127.0.0.1:8090/"><meta property="og:image" content="http://127.0.0.1:8090/assets/images/demo/patakpart.webp"><meta property="og:image:alt" content="Patakpart Vendégház Ófaluban"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Foglalás: Patakpart Vendégház"><meta name="twitter:description" content="Bemutató online szállásfoglalás."><meta name="twitter:image" content="http://127.0.0.1:8090/assets/images/demo/patakpart.webp"><link rel="stylesheet" href="/foglalomotor/assets/app.css?v=forest-hungary-25"><meta name="robots" content="noindex, nofollow"><script>document.addEventListener("submit",function(e){e.preventDefault()})</script></head><body>
+        <div class="admin-layout">
+            <aside class="admin-sidebar" data-admin-sidebar>
+                <div class="admin-sidebar-head"><h1>Patakpart Admin</h1><button class="admin-menu-toggle" type="button" aria-expanded="false" aria-controls="admin-navigation" data-admin-menu-toggle><span></span><span></span><span></span><b>Menü</b></button></div>
+                <div class="admin-sidebar-menu" id="admin-navigation" data-admin-menu>
+                <nav>
+                    <a class="" href="/admin/">Áttekintés</a>
+                    <a class="" href="/admin/pages/calendar.html">Naptár</a>
+                    <a class="" href="/admin/pages/bookings.html">Foglalások</a>
+                    <a class="" href="/admin/pages/archive.html">Archívum</a>
+                    <a class="" href="/admin/pages/accommodations.html">Szálláshelyek</a>
+                    <a class="active" href="/admin/pages/prices.html">Szállásárak</a>
+                    <a class="" href="/admin/pages/extras.html">Extrák</a>
+                    <a class="" href="/admin/pages/periods.html">Árazási időszakok</a>
+                    <a class="" href="/admin/pages/blocked.html">Lezárt időpontok</a>
+                    <a class="" href="/admin/pages/coupons.html">Kuponok</a>
+                    <a class="" href="/admin/pages/settings.html">Beállítások</a>
+                    <a href="/foglalas/">Publikus oldal</a>
+                </nav>
+                </div>
+            </aside>
+            <main class="admin-content">
+                <div class="admin-topbar">
+                    <div><p class="eyebrow">Funkcionális preview</p><h1>Szállásárak</h1></div>
+                    <div class="admin-topbar-actions"><a class="button secondary admin-public-switch" href="/foglalas/">Foglalási oldal</a><span>Bemutató rendszer · demo</span></div>
+                </div>
+                
+                
+                <section class="admin-card price-matrix-card"><div class="admin-topbar"><div><p class="eyebrow">Patakpart Vendégház</p><h2>Szállásárak</h2><p>A megadott díjak vendégszámonként és éjszakánként értendők. A jacuzzi díja az Extrák menüben szerkeszthető.</p></div></div><form method="post" action="/admin/manage"><input type="hidden" name="action" value="prices_save"><div class="price-accommodation-list"><fieldset class="fieldset price-accommodation-card"><legend>Patakpart Vendégház</legend><div class="price-input-grid"><label><span>2 fő – hétköznapi ár / éj</span><div class="price-input"><input type="number" inputmode="numeric" min="0" name="weekday_price_PATAKPART_2" value="35000"><span>Ft</span></div></label><label><span>2 fő – hétvégi ár / éj</span><div class="price-input"><input type="number" inputmode="numeric" min="0" name="weekend_price_PATAKPART_2" value="35000"><span>Ft</span></div></label><label><span>3 fő – hétköznapi ár / éj</span><div class="price-input"><input type="number" inputmode="numeric" min="0" name="weekday_price_PATAKPART_3" value="42000"><span>Ft</span></div></label><label><span>3 fő – hétvégi ár / éj</span><div class="price-input"><input type="number" inputmode="numeric" min="0" name="weekend_price_PATAKPART_3" value="42000"><span>Ft</span></div></label><label><span>4 fő – hétköznapi ár / éj</span><div class="price-input"><input type="number" inputmode="numeric" min="0" name="weekday_price_PATAKPART_4" value="45000"><span>Ft</span></div></label><label><span>4 fő – hétvégi ár / éj</span><div class="price-input"><input type="number" inputmode="numeric" min="0" name="weekend_price_PATAKPART_4" value="45000"><span>Ft</span></div></label><label><span>5 fő – hétköznapi ár / éj</span><div class="price-input"><input type="number" inputmode="numeric" min="0" name="weekday_price_PATAKPART_5" value="52000"><span>Ft</span></div></label><label><span>5 fő – hétvégi ár / éj</span><div class="price-input"><input type="number" inputmode="numeric" min="0" name="weekend_price_PATAKPART_5" value="52000"><span>Ft</span></div></label><label><span>6 fő – hétköznapi ár / éj</span><div class="price-input"><input type="number" inputmode="numeric" min="0" name="weekday_price_PATAKPART_6" value="59000"><span>Ft</span></div></label><label><span>6 fő – hétvégi ár / éj</span><div class="price-input"><input type="number" inputmode="numeric" min="0" name="weekend_price_PATAKPART_6" value="59000"><span>Ft</span></div></label><label><span>7 fő – hétköznapi ár / éj</span><div class="price-input"><input type="number" inputmode="numeric" min="0" name="weekday_price_PATAKPART_7" value="66000"><span>Ft</span></div></label><label><span>7 fő – hétvégi ár / éj</span><div class="price-input"><input type="number" inputmode="numeric" min="0" name="weekend_price_PATAKPART_7" value="66000"><span>Ft</span></div></label></div></fieldset></div><div class="actions"><button class="primary" type="submit">Szállásárak mentése</button></div></form></section>
+            </main>
+        </div>
+        <script src="/foglalomotor/assets/app.js?v=forest-hungary-25"></script>
+    </body></html>
