@@ -75,3 +75,5 @@
 
 @media(max-width:800px){.house-layout,.house-business-grid{grid-template-columns:1fr;gap:2rem}.house-layout>*{min-width:0}.house-business-grid>img.house-feature-image{height:auto;max-height:420px;min-height:0}.house-gallery-actions{flex-wrap:wrap}}
 @media(max-width:500px){.house-outside-photos{grid-template-rows:220px 170px 150px}.house-facts{gap:1rem}.amenity-tabs button{min-height:66px}}
+/* A családi képen a teljes társaság és a jacuzzi is látható. */
+.house-outside-photos figure:first-child img { object-fit:contain;object-position:center; }

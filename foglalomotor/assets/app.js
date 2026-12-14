@@ -759,6 +759,7 @@ window.LigetlakBoot = function () {
             newYearNotice +
             '<div class="quote-summary">' +
             '<div><span>Szállás részösszeg</span><strong>' + escapeHtml(quote.room_subtotal) + '</strong></div>' +
+            '<div><span>3 év alatti gyermekek kedvezménye</span><strong>-' + escapeHtml(quote.child_discount) + '</strong></div>' +
             '<div><span>Extrák</span><strong>' + escapeHtml(quote.extras_total) + '</strong></div>' +
             '<div><span>Kupon kedvezmény</span><strong>-' + escapeHtml(quote.coupon_discount) + '</strong></div>' +
             '<div class="total"><span>Végösszeg</span><strong>' + escapeHtml(quote.total) + '</strong></div>' +
@@ -1045,3 +1046,6 @@ window.LigetlakBoot = function () {
 
 window.LigetlakBoot();
 
+
+document.addEventListener("click", e => { const day=e.target.closest("[data-admin-add-date]"); if(!day || e.target.closest("a,button,input"))return; location.href="/admin/?page=bookings&action=new&checkin="+encodeURIComponent(day.dataset.adminAddDate); });
+document.addEventListener("keydown", e => { if((e.key==="Enter"||e.key===" ") && e.target.matches("[data-admin-add-date]")){e.preventDefault();location.href="/admin/?page=bookings&action=new&checkin="+encodeURIComponent(e.target.dataset.adminAddDate)} });

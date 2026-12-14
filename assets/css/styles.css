@@ -1272,3 +1272,26 @@ body:not(.page-home) .page-hero h1{font-size:clamp(3.2rem,5.5vw,6rem);max-width:
   .footer-simple nav { gap:.8rem 1.2rem; }
   .footer-social a { min-width:44px; min-height:44px; display:inline-flex; align-items:center; justify-content:center; }
 }
+
+.page-ajandekutalvany .gift-value{position:relative;background:#344a38;padding-block:5rem}.page-ajandekutalvany .gift-value h2,.page-ajandekutalvany .gift-value p{color:#f5f1e8}.page-ajandekutalvany .gift-value:before,.page-ajandekutalvany .gift-value:after{content:'';position:absolute;left:0;right:0;height:42px;background:#ede3d0;mask:url('../graphics/grafikai-elem.webp') center/42px 42px repeat-x;-webkit-mask:url('../graphics/grafikai-elem.webp') center/42px 42px repeat-x}.page-ajandekutalvany .gift-value:before{top:0}.page-ajandekutalvany .gift-value:after{bottom:0}.page-ajandekutalvany .editorial:has(#voucher-name){align-items:start}
+.consent-banner{position:fixed;z-index:10000;bottom:0;left:0;right:0;background:#f5f1e8;color:#302e29;box-shadow:0 -4px 18px #0003;padding:1.2rem var(--gutter)}.consent-banner[hidden]{display:none}.consent-inner{max-width:var(--max);margin:auto;display:flex;align-items:center;gap:2rem;justify-content:space-between}.consent-inner p{margin:.35rem 0}.consent-actions{display:flex;flex-wrap:wrap;gap:.6rem}.consent-actions button,.consent-banner button[data-open-consent]{border:0;background:#344a38;color:#f5f1e8;padding:.7rem 1rem;cursor:pointer}.consent-settings-link{border:0;background:none;color:inherit;text-decoration:underline;cursor:pointer}.map-consent{height:100%;display:grid;place-content:center;text-align:center;padding:1rem;background:#ede3d0}.map-consent .button{justify-self:center}[data-map-placeholder]{padding:1rem;background:#ede3d0;color:#344a38}@media(max-width:700px){.consent-inner{display:block}.consent-actions{margin-top:1rem}.consent-actions button{flex:1 1 40%}.consent-banner{max-height:70vh;overflow:auto}}
+
+/* Az ajándékutalvány teljes képe maradjon látható a saját oldalán. */
+.page-ajandekutalvany .voucher-image { height:auto; object-fit:contain; }
+
+/* A boríték kivágása és az oldalhoz illő természetes árnyék. */
+.gift-visual { filter:drop-shadow(7px 8px 0 rgba(73,55,39,.14)); }
+.gift-visual img { filter:none;clip-path:polygon(49.5% 1%,69% 21%,79% 21%,80% 33%,85% 42%,85% 99%,13% 99%,13% 42%,16.5% 34%,16.5% 27%,28% 25%); }
+.consent-launcher{position:fixed;left:1rem;bottom:1rem;z-index:9998;width:52px;height:52px;border:2px solid #ede3d0;border-radius:50%;background:#344a38;color:#ede3d0;box-shadow:4px 5px 0 rgba(73,55,39,.2);cursor:pointer;display:grid;place-items:center;font-size:1.55rem}.consent-launcher:focus-visible{outline:2px solid #344a38;outline-offset:3px}.consent-launcher svg{width:26px;height:26px}
+.page-kapcsolat .contact-form{align-self:start}.page-kapcsolat .contact-form .form-grid{margin-top:0}
+.form-note:empty { display:none; }
+@media (min-width:851px) { .page-kapcsolat .contact-form { margin-top:1.05rem; } }
+/* Tömör dátumkereső és egységes, sima homokszín. */
+.section--sand { background-image:none; }
+.home-date-search { display:flex; align-items:end; gap:.75rem; flex-wrap:wrap; }
+.home-date-search label { display:grid; gap:.3rem; color:#344a38; }
+.home-date-search input { font:inherit; min-height:48px; padding:.55rem .65rem; background:#f5f1e8; border:1px solid #bba68c; color:#302e29; }
+.home-date-search .button { min-height:48px; }
+.consent-inner label { display:flex;align-items:center;gap:.55rem; }
+.consent-inner label input[type=checkbox] { width:1.1rem;height:1.1rem;margin:0;flex:0 0 auto; }
+.gift-visual img {clip-path:url('../graphics/gift-cutout.svg#cutout');}

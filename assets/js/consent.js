@@ -1,0 +1,13 @@
+(()=>{
+  const key='patakpart-consent-v1';
+  let value=null;try{value=JSON.parse(localStorage.getItem(key))}catch{}
+  window.patakConsent={maps:value?.maps===true};
+  const text=document.createElement('section');text.className='consent-banner';text.setAttribute('aria-label','Süti- és térképbeállítások');text.hidden=!!value;
+  text.innerHTML='<div class="consent-inner"><div><strong>Adatvédelmi beállítások</strong><p>A működéshez szükséges tárolás mellett külső térképeket is használunk. Ezek betöltésekor a térképszolgáltatók kapcsolatot létesítenek az eszközével. A választását később módosíthatja.</p><label><input type="checkbox" data-map-choice> Külső térképek engedélyezése</label></div><div class="consent-actions"><button type="button" data-essential>Csak szükséges</button><button type="button" data-save>Beállítások mentése</button><button type="button" data-all>Összes elfogadása</button></div></div>';
+  const renderMaps=()=>{document.querySelectorAll('iframe[data-consent-src]').forEach(frame=>{if(window.patakConsent.maps){if(!frame.getAttribute('src'))frame.src=frame.dataset.consentSrc;frame.hidden=false}else{frame.removeAttribute('src');frame.hidden=true}});document.querySelectorAll('[data-map-placeholder]').forEach(el=>{el.hidden=window.patakConsent.maps});};
+  const save=maps=>{window.patakConsent={maps};try{localStorage.setItem(key,JSON.stringify({maps,at:new Date().toISOString()}))}catch{}text.hidden=true;renderMaps();document.dispatchEvent(new CustomEvent('patak-consent-change',{detail:window.patakConsent}));};
+  text.querySelector('[data-essential]').addEventListener('click',()=>save(false));text.querySelector('[data-save]').addEventListener('click',()=>save(text.querySelector('[data-map-choice]').checked));text.querySelector('[data-all]').addEventListener('click',()=>save(true));
+  const open=()=>{text.hidden=false;text.querySelector('[data-map-choice]').checked=window.patakConsent.maps;text.querySelector('[data-essential]').focus()};
+  document.addEventListener('click',event=>{if(event.target.closest('[data-open-consent]'))open()});
+  const launcher=document.createElement('button');launcher.type='button';launcher.className='consent-launcher';launcher.setAttribute('aria-label','Sütibeállítások megnyitása');launcher.setAttribute('data-open-consent','');launcher.innerHTML='<svg viewBox="0 0 32 32" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M16 3C10 3 4 8 4 16s5 13 12 13 13-6 13-13c-4 .2-6-2-6-5-3 0-5-3-7-8Z"/><circle cx="11" cy="13" r="1.5" fill="currentColor"/><circle cx="18" cy="20" r="1.5" fill="currentColor"/><circle cx="10" cy="21" r="1.5" fill="currentColor"/></svg>';document.body.append(launcher,text);renderMaps();
+})();

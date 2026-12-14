@@ -16,3 +16,14 @@
 @media(max-width:600px){.tr-book .container{width:calc(100% - 5.5rem)}.tr-book::before{left:0;right:auto}.tr-book::after{right:0;left:auto}}
 
 @media(max-width:600px){.tr-grid{grid-template-columns:1fr;gap:1.75rem}.tr-photo,.tr-hiking .tr-photo{height:auto;aspect-ratio:16/10;object-fit:cover}.tr-grid h3{font-size:1.5rem}.tr-family .button{font-size:1rem;min-height:44px}.tr-intro,.tr-story{gap:1.5rem}.tr-map{height:320px}}
+
+.tr-family{display:grid!important;grid-auto-flow:column;grid-auto-columns:calc((100% - 3rem)/3);grid-template-columns:none!important;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;cursor:grab}.tr-family::-webkit-scrollbar{display:none}.tr-family article{scroll-snap-align:start}.tr-family.is-dragging{cursor:grabbing;scroll-snap-type:none;user-select:none}.family-carousel-controls{display:flex;align-items:center;justify-content:center;gap:1rem;margin-top:1.5rem}.family-carousel-controls button{border:0;background:#344a38;color:#f5f1e8;min-width:44px;min-height:44px;font-size:1.5rem}.family-dots{display:flex;gap:.45rem;flex-wrap:wrap;justify-content:center}.family-dots button{width:12px;min-width:12px;height:12px;min-height:12px;padding:0;border-radius:50%;background:#a9b29f}.family-dots button[aria-current=true]{background:#344a38}@media(max-width:900px){.tr-family{grid-auto-columns:calc((100% - 1.5rem)/2)}}@media(max-width:600px){.tr-family{grid-auto-columns:100%}}
+.tr-local-list article a { color:#344a38; }
+.tr-family { scroll-behavior:auto; }
+.tr-family-shell { position:relative; padding-inline:2.5rem; }
+.family-carousel-controls .family-prev,.family-carousel-controls .family-next { position:absolute; top:40%; transform:translateY(-50%); background:transparent; color:#344a38; border:0; font-size:2.5rem; box-shadow:none; z-index:2; }
+.family-carousel-controls .family-prev { left:0; }.family-carousel-controls .family-next { right:0; }
+.family-carousel-controls { margin-top:1.2rem; }
+.tr-restaurant-pin { background:#344a38; color:#f5f1e8; border:2px solid #f5f1e8; border-radius:50%; display:grid;place-items:center; box-shadow:0 2px 4px #0006; }
+.tr-restaurant-pin svg { width:20px; height:20px; }
+.tr-family-shell{padding-inline:3.75rem}.family-carousel-controls .family-prev,.family-carousel-controls .family-next{font-family:Arial,sans-serif;font-weight:900;font-size:3.5rem;line-height:1}.family-carousel-controls{margin-top:2.5rem}@media(max-width:600px){.tr-family-shell{padding-inline:2.75rem}}

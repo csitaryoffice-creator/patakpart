@@ -3999,3 +3999,6 @@ body *, .booking-page * { border-radius: 0 !important; }
 .booking-conditions h3 { margin: 0 0 10px; color: #344a38; font-size: 1.35rem; line-height: 1.2; }
 .booking-conditions p { margin: 0; line-height: 1.55; }
 @media (max-width: 760px) { .booking-conditions { grid-template-columns: 1fr; gap: 20px; } }
+
+.admin-calendar-day[data-admin-add-date]{cursor:pointer}.admin-calendar-day[data-admin-add-date]:focus-visible{outline:2px solid #344a38;outline-offset:-2px}
+.quote-summary .total span,.quote-summary .total strong{font-size:1.35rem!important;font-weight:800!important;color:#344a38}

@@ -121,3 +121,12 @@
     });
   });
 })();
+
+(() => {
+  const form=document.querySelector('.home-date-search');if(!form)return;
+  const start=form.elements.checkin_date,end=form.elements.checkout_date;
+  const today=new Date(),local=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+  start.min=local;end.min=local;
+  const validate=()=>{end.min=start.value||local;end.setCustomValidity(start.value&&end.value&&end.value<=start.value?'A távozás napja legyen az érkezés után.':'')};
+  start.addEventListener('change',validate);end.addEventListener('change',validate);form.addEventListener('submit',validate);
+})();

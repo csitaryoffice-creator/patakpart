@@ -4043,3 +4043,4 @@ button,input,select,textarea{font-family:PatakpartSzoveg,sans-serif}
 .button,button.button,a.button{background:#344a38!important;color:#f5f1e8!important;border:0!important}
 .button:not(:disabled):hover,.button:not(:disabled):focus-visible,button.button:not(:disabled):hover,a.button:hover,a.button:focus-visible{background:#f5f1e8!important;color:#344a38!important}
 }
+@scope (.booking-integrated) { .quote-summary .total span,.quote-summary .total strong{font-size:1.35rem!important;font-weight:800!important;color:#344a38} }
