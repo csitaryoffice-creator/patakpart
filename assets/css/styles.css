@@ -1376,3 +1376,15 @@ body:not(.page-home) .page-hero h1{font-size:clamp(3.2rem,5.5vw,6rem);max-width:
  .page-foglalas .booking-demo-section>.container{width:calc(100% - 1.5rem)}
  .page-foglalas .booking-shell{padding:.75rem}
 }
+/* A kezdőlap kért mobilos igazításai. */
+@media(max-width:700px){
+ .page-home .home-date-search{display:grid;grid-template-columns:minmax(0,1fr);width:100%;min-width:0}
+ .page-home .home-date-search label,.page-home .home-date-search input,.page-home .home-date-search .button{box-sizing:border-box;width:100%;min-width:0;max-width:100%}
+ .page-home .editorial--reverse:has(>img)>img{order:1}
+ .page-home .section--sand:has(.gift-visual) h2{font-size:clamp(2.2rem,4vw,4rem)}
+}
+@media(min-width:701px){
+ .page-home .home-facts::before,.page-home .home-facts::after{height:72px;mask-size:72px 72px;-webkit-mask-size:72px 72px}
+ .page-home .home-facts::before{mask-position:center top;-webkit-mask-position:center top}
+ .page-home .home-facts::after{mask-position:center bottom;-webkit-mask-position:center bottom}
+}
