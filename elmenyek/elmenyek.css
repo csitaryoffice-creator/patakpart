@@ -54,3 +54,8 @@
  .tr-intro{display:flex;flex-direction:column;align-items:stretch;gap:0}.tr-intro>div{display:contents}.tr-intro>div>h2{order:0}.tr-intro>.tr-intro-photo{order:1;margin:0 0 1.5rem}.tr-intro>div>:not(h2){order:2}.tr-intro>div>.button{align-self:flex-start}
  .tr-local-list{grid-template-columns:1fr;justify-items:center}.tr-local-list article{width:min(100%,42rem)}
 }
+@media(max-width:700px){
+ .tr-family-shell{padding-inline:1.75rem}
+ .tr-family article .tr-photo{filter:drop-shadow(7px 8px 0 rgba(73,55,39,.14))}
+ .tr-family article .button{box-shadow:3px 3px 0 rgba(68,51,37,.25),inset 0 0 0 1px rgba(255,255,255,.32)}
+}

@@ -1361,3 +1361,18 @@ body:not(.page-home) .page-hero h1{font-size:clamp(3.2rem,5.5vw,6rem);max-width:
 }
 /* A beépített alakzat mobilos Safariban is levágja a kép sötét hátterét. */
 .gift-visual img,.editorial>.gift-visual img{clip-path:polygon(49.4% 1.4%,50% 1%,50.6% 1.4%,68.6% 21.2%,77.2% 21%,78.3% 21.3%,79.1% 22.9%,79.8% 34%,82% 36.5%,83.7% 39%,84.9% 42.3%,84.9% 98.1%,84.6% 98.7%,84% 98.9%,14.4% 98.9%,13.7% 98.7%,13.5% 98.1%,13.5% 42.4%,14.3% 38.6%,15.5% 36%,16.9% 34.8%,16.7% 28.9%,16.8% 27.1%,18.5% 26.6%,28.1% 25.5%);-webkit-clip-path:polygon(49.4% 1.4%,50% 1%,50.6% 1.4%,68.6% 21.2%,77.2% 21%,78.3% 21.3%,79.1% 22.9%,79.8% 34%,82% 36.5%,83.7% 39%,84.9% 42.3%,84.9% 98.1%,84.6% 98.7%,84% 98.9%,14.4% 98.9%,13.7% 98.7%,13.5% 98.1%,13.5% 42.4%,14.3% 38.6%,15.5% 36%,16.9% 34.8%,16.7% 28.9%,16.8% 27.1%,18.5% 26.6%,28.1% 25.5%)}
+/* Mobilos térközök és méretek. */
+@media(max-width:700px){
+ .page-home .home-date-search{display:flex;flex-direction:column;align-items:stretch;gap:1rem}
+ .page-home .home-date-search label{margin:0;width:100%}
+ .page-home .home-facts::before,.page-home .home-facts::after{height:72px;mask-size:72px 72px;-webkit-mask-size:72px 72px}
+ .page-home .home-facts::before{mask-position:center top;-webkit-mask-position:center top}
+ .page-home .home-facts::after{mask-position:center bottom;-webkit-mask-position:center bottom}
+ .page-home .home-facts .facts li,.page-home .home-facts .facts li:nth-child(even){border:0}
+ .page-home .section--sand:has(.gift-visual) h2{max-width:none;font-size:clamp(1.55rem,6.6vw,2.4rem)}
+ main p + p{margin-top:0}
+ .nav-shell{gap:.4rem}
+ .nav-shell .nav-languages{margin-left:0}
+ .page-foglalas .booking-demo-section>.container{width:calc(100% - 1.5rem)}
+ .page-foglalas .booking-shell{padding:.75rem}
+}
