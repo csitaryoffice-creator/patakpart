@@ -60,8 +60,9 @@
     let index = 0, timer, transitionTimer, startX = null, startY = null;
     const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
     const visible = () => window.innerWidth <= 700 ? 1 : window.innerWidth <= 1050 ? 2 : 3;
-    const dots = slides.map((slide, i) => { const dot = document.createElement('button'); dot.type='button'; dot.className='review-dot'; dot.setAttribute('aria-label', (i+1)+'. vélemény'); dot.addEventListener('click',()=>{ change(i); restart(); }); controls.append(dot); return dot; });
-    function render() { const count=visible(); slides.forEach((slide,i)=>{const pos=(i-index+slides.length)%slides.length; slide.style.order=pos; slide.hidden=pos>=count;}); dots.forEach((dot,i)=>dot.setAttribute('aria-current',i===index?'true':'false')); }
+    const dots = slides.map((slide, i) => { const dot = document.createElement('button'); dot.type='button'; dot.className='review-dot'; dot.textContent=i+1; dot.setAttribute('aria-label', (i+1)+'. vélemény'); dot.addEventListener('click',()=>{ change(i); restart(); }); controls.append(dot); return dot; });
+    const counter=document.createElement('span'); counter.className='review-counter'; controls.append(counter);
+    function render() { counter.textContent=(index+1)+' / '+slides.length; const count=visible(); slides.forEach((slide,i)=>{const pos=(i-index+slides.length)%slides.length; slide.style.order=pos; slide.hidden=pos>=count;}); dots.forEach((dot,i)=>dot.setAttribute('aria-current',i===index?'true':'false')); }
     function change(next, direction=1) { clearTimeout(transitionTimer); next=(next+slides.length)%slides.length; if(next===index) return; if(motion.matches){index=next;render();return;} track.classList.remove('review-track--enter','review-track--exit'); track.style.setProperty('--review-direction',direction); void track.offsetWidth; track.classList.add('review-track--exit'); transitionTimer=setTimeout(()=>{index=next;render();track.classList.remove('review-track--exit');void track.offsetWidth;track.classList.add('review-track--enter');},220); }
     function restart(){clearInterval(timer); if(!motion.matches) timer=setInterval(()=>change(index+1),4800);}
     [['prev', 'Előző vélemények', '‹', -1], ['next', 'Következő vélemények', '›', 1]].forEach(([side, label, symbol, direction]) => {
@@ -81,7 +82,7 @@
 
   const bookingMount = document.querySelector('#booking-integrated');
   if (bookingMount) {
-    const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/foglalomotor/assets/app-scoped.css'; document.head.append(css);
+    const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/foglalomotor/assets/app-scoped.css?v=20261214-booking3'; document.head.append(css);
     fetch('/foglalomotor/' + window.location.search).then(response => { if (!response.ok) throw new Error('unavailable'); return response.text(); }).then(html => {
       const doc = new DOMParser().parseFromString(html, 'text/html');
       const page = doc.querySelector('.booking-page');

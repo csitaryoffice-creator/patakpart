@@ -4044,3 +4044,19 @@ button,input,select,textarea{font-family:PatakpartSzoveg,sans-serif}
 .button:not(:disabled):hover,.button:not(:disabled):focus-visible,button.button:not(:disabled):hover,a.button:hover,a.button:focus-visible{background:#f5f1e8!important;color:#344a38!important}
 }
 @scope (.booking-integrated) { .quote-summary .total span,.quote-summary .total strong{font-size:1.35rem!important;font-weight:800!important;color:#344a38} }
+.booking-page .booking-consents{display:grid;gap:.85rem;margin:1.5rem 0}
+.booking-page .booking-consent{display:flex;align-items:flex-start;gap:.7rem;line-height:1.4}
+.booking-page .booking-consent input{flex:0 0 auto;width:1.15rem;height:1.15rem;margin:.18rem 0 0}
+.booking-page .booking-consent a{text-decoration:underline}
+.booking-page .booking-consent{display:flex;align-items:flex-start;gap:.55rem}
+.booking-page .booking-consent input[type="checkbox"]{appearance:auto;box-sizing:border-box;flex:0 0 1em;width:1em;height:1em;min-width:0;min-height:0;padding:0;margin:.22em 0 0;accent-color:#344a38}
+.booking-page .booking-consent span{display:block;flex:1;min-width:0;margin:0;font:inherit;line-height:1.4}
+/* A beágyazott foglaló a .booking-page tartalmát veszi át. */
+#booking-integrated .booking-consents{display:grid;gap:.85rem;margin:1.5rem 0}
+#booking-integrated .booking-consent{display:flex;align-items:flex-start;gap:.55rem;margin:0}
+#booking-integrated .booking-consent input[type="checkbox"]{appearance:auto;box-sizing:border-box;flex:0 0 1em;width:1em;height:1em;min-width:0;min-height:0;padding:0;margin:.22em 0 0;accent-color:#344a38}
+#booking-integrated .booking-consent span{display:block;flex:1;min-width:0;margin:0;font:inherit;line-height:1.4}
+#booking-integrated .booking-extra-option{align-items:flex-start!important}
+#booking-integrated .booking-extra-option input[type="checkbox"]{min-height:0!important;padding:0!important;margin:.2rem 0 0!important}
+#booking-integrated .booking-extra-option span{margin:0;line-height:1.45}
+#booking-integrated :is(button.button,a.button){font-family:var(--body)!important;font-size:clamp(1.05rem,.98rem + .25vw,1.18rem)!important;font-weight:700!important;text-transform:none!important;font-variant:normal!important;letter-spacing:.015em!important}

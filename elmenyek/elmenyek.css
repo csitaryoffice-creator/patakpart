@@ -27,3 +27,30 @@
 .tr-restaurant-pin { background:#344a38; color:#f5f1e8; border:2px solid #f5f1e8; border-radius:50%; display:grid;place-items:center; box-shadow:0 2px 4px #0006; }
 .tr-restaurant-pin svg { width:20px; height:20px; }
 .tr-family-shell{padding-inline:3.75rem}.family-carousel-controls .family-prev,.family-carousel-controls .family-next{font-family:Arial,sans-serif;font-weight:900;font-size:3.5rem;line-height:1}.family-carousel-controls{margin-top:2.5rem}@media(max-width:600px){.tr-family-shell{padding-inline:2.75rem}}
+
+/* Élmények: mobilos képsorrend és kártyák. */
+@media (max-width:700px) {
+  .tr-intro { display:flex; flex-direction:column; align-items:stretch; gap:0; }
+  .tr-intro > div { display:contents; }
+  .tr-intro > div > h2 { order:0; }
+  .tr-intro > .tr-intro-photo { order:1; margin:0 0 1.5rem; }
+  .tr-intro > div > :not(h2) { order:2; }
+  .tr-intro > div > .button { align-self:flex-start; }
+  .page-elmenyek .tr-hiking .tr-grid article h3,
+  .page-elmenyek .tr-hiking .tr-grid article p { margin-left:.65rem; margin-right:.65rem; }
+  .tr-family article { background:#344a38; padding:1rem; box-shadow:7px 8px 0 rgba(20,31,23,.18); }
+  .page-elmenyek .tr-family article h3,
+  .page-elmenyek .tr-family article p { color:#f5f1e8; }
+  .tr-family article .button { background:#f5f1e8; color:#344a38; }
+  .family-carousel-controls .family-prev,
+  .family-carousel-controls .family-next { font-family:inherit; font-weight:400; font-size:2.5rem; }
+  .tr-book::before,.tr-book::after { width:80px; height:100%; aspect-ratio:auto; mask-size:contain; -webkit-mask-size:contain; }
+  .tr-book::before { transform:translateX(-75%); }
+  .tr-book::after { transform:translateX(75%); }
+  .tr-book .container { width:calc(100% - 3rem); }
+}
+@media(max-width:700px){.tr-book::before,.tr-book::after{display:none}}
+@media(min-width:701px) and (max-width:1050px){
+ .tr-intro{display:flex;flex-direction:column;align-items:stretch;gap:0}.tr-intro>div{display:contents}.tr-intro>div>h2{order:0}.tr-intro>.tr-intro-photo{order:1;margin:0 0 1.5rem}.tr-intro>div>:not(h2){order:2}.tr-intro>div>.button{align-self:flex-start}
+ .tr-local-list{grid-template-columns:1fr;justify-items:center}.tr-local-list article{width:min(100%,42rem)}
+}

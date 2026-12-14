@@ -77,3 +77,33 @@
 @media(max-width:500px){.house-outside-photos{grid-template-rows:220px 170px 150px}.house-facts{gap:1rem}.amenity-tabs button{min-height:66px}}
 /* A családi képen a teljes társaság és a jacuzzi is látható. */
 .house-outside-photos figure:first-child img { object-fit:contain;object-position:center; }
+
+/* A vendégház szekcióinak mobilos sorrendje és térközei. */
+@media (max-width:700px) {
+  .house-layout .house-plan { order:-1; }
+  .amenity-panel { padding:2.75rem 2.5rem; }
+  .house-outside-photos figure:first-child img { object-fit:cover; object-position:center; }
+  .house-business-grid { display:flex; flex-direction:column; align-items:stretch; gap:0; }
+  .house-business-grid > div { display:contents; }
+  .house-business-grid > div > h2 { order:0; }
+  .house-business-grid > img.house-feature-image { order:1; margin:0 0 1.5rem; }
+  .house-business-grid > div > :not(h2) { order:2; }
+  .house-book .house-book-grid { display:flex; flex-direction:column; align-items:stretch; gap:0; }
+  .house-book .house-book-copy { display:contents; }
+  .house-book .house-book-copy h2 { order:0; }
+  .house-book .house-book-photo { order:1; margin:0 0 1.5rem; }
+  .house-book .house-book-inner { order:2; }
+}
+@media (max-width:700px) {
+  .house-business-grid > div > .button { align-self:flex-start; width:auto; }
+}
+@media(min-width:701px) and (max-width:1050px){
+ .house-outside-photos figure:first-child img{object-fit:cover}
+ .house-layout{display:flex;flex-direction:column;align-items:stretch}.house-layout .house-plan{order:-1}
+ .house-business-grid,.house-book .house-book-grid{display:flex;flex-direction:column;align-items:stretch;gap:0}
+ .house-business-grid>div,.house-book .house-book-copy{display:contents}
+ .house-business-grid>div>h2,.house-book .house-book-copy h2{order:0}
+ .house-business-grid>img.house-feature-image,.house-book .house-book-photo{order:1;margin:0 0 1.5rem}
+ .house-business-grid>div>:not(h2),.house-book .house-book-inner{order:2}
+ .house-business-grid>div>.button{align-self:flex-start}
+}

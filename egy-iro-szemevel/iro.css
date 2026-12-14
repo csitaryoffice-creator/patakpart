@@ -16,3 +16,12 @@
 @media(max-width:800px){.iro-recommendation .iro-recommendation-grid{grid-template-columns:1fr;gap:1.5rem}.iro-recommendation img{height:300px}}
 .page-elmenyek .iro-recommendation{background:#e7d8bd}
 .page-elmenyek .iro-recommendation + .tr-book{background:transparent}
+@media(max-width:700px){
+ .iro-recommendation .iro-recommendation-grid{display:flex;flex-direction:column;align-items:stretch;gap:0}
+ .iro-recommendation-grid>div{display:contents}
+ .iro-recommendation-grid>div>h2{order:0}
+ .iro-recommendation-grid>img{order:1;margin:0 0 1.5rem}
+ .iro-recommendation-grid>div>p{order:2}
+ .iro-recommendation-grid>div>.button{order:3;align-self:flex-start;width:auto}
+}
+@media(min-width:701px) and (max-width:1050px){.iro-recommendation .iro-recommendation-grid{display:flex;flex-direction:column;align-items:stretch;gap:0}.iro-recommendation-grid>div{display:contents}.iro-recommendation-grid>div>h2{order:0}.iro-recommendation-grid>img{order:1;margin:0 0 1.5rem}.iro-recommendation-grid>div>p{order:2}.iro-recommendation-grid>div>.button{order:3;align-self:flex-start}}
