@@ -1354,3 +1354,10 @@ body:not(.page-home) .page-hero h1{font-size:clamp(3.2rem,5.5vw,6rem);max-width:
 .gift-visual{width:100%;max-width:645px;margin-inline:auto;filter:none}
 .gift-visual img{display:block;width:100%;height:auto;max-height:none;object-fit:initial;filter:none;clip-path:url('../graphics/gift-cutout.svg#cutout')}
 @media(max-width:1050px){.editorial>.gift-visual{width:100%;max-width:645px;margin:1rem auto 1.5rem;align-self:center}}
+/* Mobilon és tableten a kép üres szélei ne kicsinyítsék a borítékot. */
+@media(max-width:1050px){
+ .editorial>.gift-visual{overflow:hidden;width:100%;max-width:520px}
+ .editorial>.gift-visual img{width:138%;max-width:none;height:auto;margin-left:-19%;clip-path:url('../graphics/gift-cutout.svg#cutout')}
+}
+/* A beépített alakzat mobilos Safariban is levágja a kép sötét hátterét. */
+.gift-visual img,.editorial>.gift-visual img{clip-path:polygon(49.4% 1.4%,50% 1%,50.6% 1.4%,68.6% 21.2%,77.2% 21%,78.3% 21.3%,79.1% 22.9%,79.8% 34%,82% 36.5%,83.7% 39%,84.9% 42.3%,84.9% 98.1%,84.6% 98.7%,84% 98.9%,14.4% 98.9%,13.7% 98.7%,13.5% 98.1%,13.5% 42.4%,14.3% 38.6%,15.5% 36%,16.9% 34.8%,16.7% 28.9%,16.8% 27.1%,18.5% 26.6%,28.1% 25.5%);-webkit-clip-path:polygon(49.4% 1.4%,50% 1%,50.6% 1.4%,68.6% 21.2%,77.2% 21%,78.3% 21.3%,79.1% 22.9%,79.8% 34%,82% 36.5%,83.7% 39%,84.9% 42.3%,84.9% 98.1%,84.6% 98.7%,84% 98.9%,14.4% 98.9%,13.7% 98.7%,13.5% 98.1%,13.5% 42.4%,14.3% 38.6%,15.5% 36%,16.9% 34.8%,16.7% 28.9%,16.8% 27.1%,18.5% 26.6%,28.1% 25.5%)}
